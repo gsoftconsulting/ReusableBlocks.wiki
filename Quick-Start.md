@@ -1,6 +1,6 @@
 # Welcome to Reusable Blocks Quick Start!
 
-Reusable programming blocks are standard of .Net classes and interfaces that help developers to reuse code and design programs from well-defined blocks of functionality. It is achieved by using block naming conventions. The blocks are developed with SOLID principles explained by Robert C. Martin in his book "Clean Code".
+Reusable programming blocks are standard of .Net classes and interfaces designed to facilitate code reuse. Program logic that built from well-defined interfaces and classes will be clean and simple to understand. The blocks implementation rely on SOLID principles as explained by Robert C. Martin in his book "Clean Code". 
 
 * **Single Responsibility** principle - Each block does one thing and one thing only. Each block inherits a single interface and implements a single method.
 
