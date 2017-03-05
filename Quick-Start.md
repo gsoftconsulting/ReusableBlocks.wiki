@@ -4,7 +4,7 @@ Reusable programming blocks standard set of .Net classes and interfaces that pro
 
 * **Single Responsibility** principle - Each block does one thing and one thing only. Each block inherits a single interface and implements a single method.
 
->     IStringReader reader = new StringReader(System.Console.In);
+>     IStringReader reader = new StringReaderBlock(System.Console.In);
 >     String s = reader.Read();
 
 >     IBinaryReader binaryReader = new FileBinaryReaderBlock("filename.dat");
