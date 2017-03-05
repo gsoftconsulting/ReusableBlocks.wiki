@@ -13,7 +13,7 @@ Reusable programming blocks standard set of .Net classes and interfaces that pro
 >     IStringListWriter stringListWriter = new StringListWriterBlock(System.Console.Out);
 >     stringListWriter.Write(new List<String> {"Hello", "world!"});
 
-* **Open Close** principle - Blocks are open to extension but closed to modification. Once a block is stable, its code should never change. New blocks can inherit from the existing blocks or developers might choose to implement the same interface in a completely new block.
+* **Open Close** principle - Blocks are open to extension but closed to modification. Once a block is stable, its code should never change. New blocks can inherit from the existing blocks, reuse the block inside another block or new block can implement the same interface and replace the old block completely. In either case, the code of existing blocks has no reason to change. 
 
 >     public class FileStringReaderBlock : IStringReader
 >     { 
