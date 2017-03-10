@@ -1,1 +1,36 @@
-Welcome to the ReusableBlocks wiki!
+# Welcome to Reusable Blocks Quick Start!
+
+Reusable programming blocks standard set of .Net classes and interfaces that promote and facilitates code reuse. Programs that built from well-defined interfaces and classes are clean and simple to understand. The blocks implementation rely on SOLID principles as explained by Robert C. Martin in his book "Clean Code". 
+
+* **Single Responsibility** principle - Each block does one thing and one thing only. Each block inherits a single interface and implements a single method.
+
+>     IStringReader reader = new StringReaderBlock(System.Console.In);
+>     String s = reader.Read();
+
+>     IBinaryReader binaryReader = new FileBinaryReaderBlock("filename.dat");
+>     bytes[] b = binaryReader.Read();
+
+>     IStringListWriter stringListWriter = new StringListWriterBlock(System.Console.Out);
+>     stringListWriter.Write(new List<String> {"Hello", "world!"});
+
+* **Open Close** principle - Blocks are open to extension but closed to modification. Once a block is stable, its code should never change. New blocks can inherit from the existing blocks, reuse the block inside another block or new block can implement the same interface and replace the old block completely. In either case, the code of existing blocks has no reason to change. 
+
+>     public class FileStringReaderBlock : IStringReader
+>     { 
+>         public string Read()...
+>     }
+
+>     public class FileStringWriterBlock : IStringWriter
+>     {
+>           public void Write(string text)...
+>     }
+
+* **Liskov Substitution** principle - all ReusableBlocks blocks inherit from interfaces. Blocks that implement the same interface can substitute each other without breaking the program. For example, if your class depends on IStringReader interface, you can replace one reader block by another without a need to recompile the class.  
+
+>     // IStringReader reader = StringReaderBlock(System.Console.In);
+>     IStringReader reader = FileStringReaderBlock("filename");
+>     MyBlock c = new MyBlock(reader);
+
+* **Interface Segregation** principle - each reusable block implements a single interface. Each interface declares single methods. This greatly reduces dependency between the reusable blocks.
+
+* **Dependency Inversion** principle - 
