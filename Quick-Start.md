@@ -31,6 +31,6 @@ Reusable programming blocks standard set of .Net classes and interfaces that pro
 >     IStringReader reader = FileStringReaderBlock("filename");
 >     MyBlock c = new MyBlock(reader);
 
-* **Interface Segregation** principle - each reusable block implements a single interface. The interfaces are designed to do one thing - to call a sing API methods. 
+* **Interface Segregation** principle - each reusable block implements a single interface. Each interface declares single methods. This greatly reduces dependency between the reusable blocks.
 
 * **Dependency Inversion** principle - 
