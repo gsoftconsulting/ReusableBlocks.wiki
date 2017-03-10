@@ -30,3 +30,6 @@ Reusable programming blocks standard set of .Net classes and interfaces that pro
 >     // IStringReader reader = StringReaderBlock(System.Console.In);
 >     IStringReader reader = FileStringReaderBlock("filename");
 >     MyBlock c = new MyBlock(reader);
+
+
+* **Dependency Inversion** principle - 
