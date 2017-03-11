@@ -25,12 +25,21 @@ Reusable programming blocks standard set of .Net classes and interfaces that pro
 >           public void Write(string text)...
 >     }
 
-* **Liskov Substitution** principle - all ReusableBlocks blocks inherit from interfaces. Blocks that implement the same interface can substitute each other without breaking the program. For example, if your class depends on IStringReader interface, you can replace one reader block by another without a need to recompile the class.  
+* **Liskov Substitution** principle - all ReusableBlocks blocks inherit from interfaces. Blocks that implement the same interface can substitute each other without breaking the program. For example, if your class depends on IStringReader interface, you can replace one reader block by another without a need to recompile your class.  
 
 >     // IStringReader reader = StringReaderBlock(System.Console.In);
 >     IStringReader reader = FileStringReaderBlock("filename");
 >     MyBlock c = new MyBlock(reader);
 
-* **Interface Segregation** principle - each reusable block implements a single interface. Each interface declares single methods. This greatly reduces inter-dependency between the blocks. Each block only depends on the only interface it implements and on interfaces it uses as configuration parameters.
+* **Interface Segregation** principle - each reusable block is a lean class that implements a single interface. Thus, it depends only on interfaces it uses - the interface and the constructor parameters. 
+
+>     public class FileXmlListWriterBlock<T> : IListWriter<T>
+>     {
+>        public FileXmlListWriterBlock(String filePath) {...}
+>        
+>        public FileXmlListWriterBlock(String folder, String fileName) {...}
+>
+>        public FileXmlListWriterBlock(IStringReader pathReader) {...}
+>      }
 
 * **Dependency Inversion** principle - 
