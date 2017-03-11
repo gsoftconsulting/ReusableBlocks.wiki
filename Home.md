@@ -17,12 +17,12 @@ Reusable programming blocks standard set of .Net classes and interfaces that pro
 
 >     public class FileStringReaderBlock : IStringReader
 >     { 
->         public string Read()...
+>         public string Read() {...}
 >     }
 
 >     public class FileStringWriterBlock : IStringWriter
 >     {
->           public void Write(string text)...
+>           public void Write(string text) {...}
 >     }
 
 * **Liskov Substitution** principle - all ReusableBlocks blocks inherit from interfaces. Blocks that implement the same interface can substitute each other without breaking the program. For example, if your class depends on IStringReader interface, you can replace one reader block by another without a need to recompile your class.  
