@@ -1,6 +1,6 @@
 # Welcome to Reusable Blocks QuickStart!
 
-Reusable programming blocks are .NEN classes and interfaces to promote and facilitates code reuse when performing common repetitive tasks. Programs constructed from well-defined blocks are clean and simple to understand, minimum time spent in debug sessions. The implementation relies on SOLID principles as explained by Robert C. Martin in his book "Clean Code". 
+Reusable programming blocks are .NET classes and interfaces to promote and facilitates code reuse when performing common repetitive tasks. Programs constructed from well-defined blocks are clean and simple to understand, minimum time spent in debug sessions. The implementation relies on SOLID principles as explained by Robert C. Martin in his book "Clean Code". 
 
 * **Single Responsibility** principle - Each block does one thing and one thing only. Each block inherits a single interface and implements a single method.
 
